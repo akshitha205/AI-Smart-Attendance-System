@@ -1,0 +1,10 @@
+Flask
+opencv-python
+deepface
+tensorflow
+numpy
+pandas
+mysql-connector-python
+Pillow
+openpyxl
+reportlab
